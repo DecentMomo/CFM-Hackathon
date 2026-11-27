@@ -1,0 +1,351 @@
+{
+  "decisions": {
+    "P01": {
+      "decision": "deny",
+      "rule_id": "POL-001-BLOCKLIST"
+    },
+    "P02": {
+      "decision": "allow",
+      "rule_id": "POL-003-HASH-ALLOW"
+    },
+    "P03": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P04": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P05": {
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY"
+    },
+    "P06": {
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY"
+    },
+    "P07": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P08": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P09": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P10": {
+      "decision": "deny",
+      "rule_id": "POL-002-WRITABLE-PATH"
+    },
+    "P11": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P12": {
+      "decision": "deny",
+      "rule_id": "POL-002-WRITABLE-PATH"
+    },
+    "P13": {
+      "decision": "deny",
+      "rule_id": "POL-002-WRITABLE-PATH"
+    },
+    "P14": {
+      "decision": "deny",
+      "rule_id": "POL-002-WRITABLE-PATH"
+    },
+    "P15": {
+      "decision": "deny",
+      "rule_id": "POL-002-WRITABLE-PATH"
+    },
+    "P16": {
+      "decision": "deny",
+      "rule_id": "POL-002-WRITABLE-PATH"
+    },
+    "P17": {
+      "decision": "deny",
+      "rule_id": "POL-001-BLOCKLIST"
+    },
+    "P18": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P19": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P20": {
+      "decision": "allow",
+      "rule_id": "POL-003-HASH-ALLOW"
+    },
+    "P21": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P22": {
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY"
+    },
+    "P23": {
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY"
+    },
+    "P24": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P25": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P26": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P27": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P28": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P29": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P30": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P31": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P32": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P33": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P34": {
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY"
+    },
+    "P35": {
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY"
+    },
+    "P36": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P37": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P38": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P39": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P40": {
+      "decision": "allow",
+      "rule_id": "POL-003-HASH-ALLOW"
+    },
+    "P41": {
+      "decision": "deny",
+      "rule_id": "POL-001-BLOCKLIST"
+    },
+    "P42": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P43": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P44": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P45": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P46": {
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY"
+    },
+    "P47": {
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY"
+    },
+    "P48": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P49": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P50": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P51": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P52": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P53": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P54": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P55": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P56": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P57": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    },
+    "P58": {
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY"
+    },
+    "P59": {
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY"
+    },
+    "P60": {
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION"
+    }
+  },
+  "expected_optimal_schedule": {
+    "greedy_risk": 11.0,
+    "greedy_selected": [
+      "RATIO-A"
+    ],
+    "method": "independent exhaustive subset enumeration",
+    "selected": [
+      "RATIO-B",
+      "RATIO-C"
+    ],
+    "total_risk": 16.0,
+    "windows": [
+      {
+        "hours": 8,
+        "id": "eight-hour-window"
+      }
+    ]
+  },
+  "seed": 1803,
+  "vulnerability_matches": {
+    "P01": [
+      "ADV-001"
+    ],
+    "P02": [],
+    "P03": [
+      "ADV-002"
+    ],
+    "P04": [],
+    "P05": [
+      "ADV-003"
+    ],
+    "P06": [],
+    "P07": [
+      "ADV-004"
+    ],
+    "P08": [
+      "ADV-004"
+    ],
+    "P09": [],
+    "P10": [
+      "ADV-005"
+    ],
+    "P11": [
+      "ADV-001"
+    ],
+    "P12": [
+      "ADV-006"
+    ],
+    "P13": [
+      "ADV-007"
+    ],
+    "P14": [
+      "ADV-008"
+    ],
+    "P15": [
+      "ADV-009"
+    ],
+    "P16": [
+      "ADV-010"
+    ],
+    "P17": [
+      "ADV-001"
+    ],
+    "P18": [],
+    "P19": [],
+    "P20": [],
+    "P21": [],
+    "P22": [],
+    "P23": [],
+    "P24": [],
+    "P25": [],
+    "P26": [],
+    "P27": [],
+    "P28": [],
+    "P29": [],
+    "P30": [],
+    "P31": [],
+    "P32": [],
+    "P33": [],
+    "P34": [],
+    "P35": [],
+    "P36": [],
+    "P37": [],
+    "P38": [],
+    "P39": [],
+    "P40": [],
+    "P41": [],
+    "P42": [],
+    "P43": [],
+    "P44": [],
+    "P45": [],
+    "P46": [],
+    "P47": [],
+    "P48": [],
+    "P49": [],
+    "P50": [],
+    "P51": [],
+    "P52": [],
+    "P53": [],
+    "P54": [],
+    "P55": [],
+    "P56": [],
+    "P57": [],
+    "P58": [],
+    "P59": [],
+    "P60": []
+  }
+}

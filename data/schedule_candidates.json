@@ -1,0 +1,23 @@
+[
+  {
+    "asset_id": "A1",
+    "hours": 5,
+    "id": "RATIO-A",
+    "product": "Trap A",
+    "risk": 11.0
+  },
+  {
+    "asset_id": "A1",
+    "hours": 4,
+    "id": "RATIO-B",
+    "product": "Trap B",
+    "risk": 8.0
+  },
+  {
+    "asset_id": "A2",
+    "hours": 4,
+    "id": "RATIO-C",
+    "product": "Trap C",
+    "risk": 8.0
+  }
+]

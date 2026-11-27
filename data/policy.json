@@ -1,0 +1,39 @@
+{
+  "allowed_hashes": [
+    "f9339da2f4526e5b0e0d4cf096feeb0fc59382c9b3218f73aae11f4555e80e1b",
+    "43cb7c782aae139eb27cc634fa6cc3dbab64e12fde305a20967507facd3a62fb",
+    "276e152aed77918370d0cdd64695a6e9300e62cba6373a69f3126a453247c9b4"
+  ],
+  "blocked_hashes": [
+    "20e8a192340769717d7d6bd2cb8e62b683e7b2d1fb00f8a898fb0853f301fd26",
+    "b887aeaaaf61a6edca2214dc29b47b842e2bec2f7c532dc933ec403831654e49",
+    "e4936eea538c76071016b3aef5f8c33ce59d3535c645baaf106f64269ae43f20"
+  ],
+  "blocked_paths": [],
+  "hash_path_exceptions": [
+    {
+      "hash": "43cb7c782aae139eb27cc634fa6cc3dbab64e12fde305a20967507facd3a62fb",
+      "path": "C:\\Users\\Public\\Approved\\portable.exe"
+    }
+  ],
+  "minimum_versions": {
+    "Acme Software": "1.0.0",
+    "Trusted Tools": "1.0.0"
+  },
+  "trusted_path_prefixes": [
+    "C:\\Program Files\\",
+    "/usr/local/"
+  ],
+  "trusted_publishers": [
+    "Acme Software",
+    "Trusted Tools"
+  ],
+  "writable_path_markers": [
+    "\\temp\\",
+    "\\downloads\\",
+    "\\appdata\\",
+    "\\programdata\\",
+    "/tmp/",
+    "c:\\users\\public\\"
+  ]
+}

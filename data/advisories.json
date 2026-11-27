@@ -1,0 +1,137 @@
+[
+  {
+    "cvss": 9.8,
+    "exploitation": "exploited",
+    "fixed_version": "1.10.0",
+    "id": "ADV-001",
+    "patch_hours": 3,
+    "product": "Acme Browser",
+    "ranges": [
+      {
+        "max": "1.10.0"
+      }
+    ]
+  },
+  {
+    "cvss": 8.8,
+    "exploitation": "active",
+    "fixed_version": "3.0.0",
+    "id": "ADV-002",
+    "patch_hours": 2,
+    "product": "SecureAgent",
+    "ranges": [
+      {
+        "max": "3.0.0"
+      }
+    ]
+  },
+  {
+    "cvss": 7.5,
+    "exploitation": "poc",
+    "fixed_version": "5.0.0",
+    "id": "ADV-003",
+    "patch_hours": 4,
+    "product": "LegacyDB Client",
+    "ranges": [
+      {
+        "max": "5.0.0"
+      }
+    ]
+  },
+  {
+    "cvss": 6.8,
+    "exploitation": "poc",
+    "fixed_version": "4.0.0",
+    "id": "ADV-004",
+    "patch_hours": 2,
+    "product": "MultiTool",
+    "ranges": [
+      {
+        "max": "2.0",
+        "min": "1.0"
+      },
+      {
+        "max": "4.0",
+        "min": "3.0"
+      }
+    ]
+  },
+  {
+    "cvss": 9.0,
+    "exploitation": "active",
+    "fixed_version": null,
+    "id": "ADV-005",
+    "patch_hours": 1,
+    "product": "OldViewer",
+    "ranges": [
+      {
+        "max": "9.0"
+      }
+    ]
+  },
+  {
+    "cvss": 7.0,
+    "exploitation": "poc",
+    "fixed_version": "7.0",
+    "id": "ADV-006",
+    "patch_hours": 2,
+    "product": "PDF Studio",
+    "ranges": [
+      {
+        "max": "7.0"
+      }
+    ]
+  },
+  {
+    "cvss": 5.5,
+    "exploitation": "none",
+    "fixed_version": "4.5",
+    "id": "ADV-007",
+    "patch_hours": 1,
+    "product": "ChatDesk",
+    "ranges": [
+      {
+        "max": "4.5"
+      }
+    ]
+  },
+  {
+    "cvss": 8.2,
+    "exploitation": "active",
+    "fixed_version": "8.0",
+    "id": "ADV-008",
+    "patch_hours": 3,
+    "product": "Backup Console",
+    "ranges": [
+      {
+        "max": "8.0"
+      }
+    ]
+  },
+  {
+    "cvss": 6.0,
+    "exploitation": "none",
+    "fixed_version": "1.1",
+    "id": "ADV-009",
+    "patch_hours": 1,
+    "product": "Linux Sync",
+    "ranges": [
+      {
+        "max": "1.1"
+      }
+    ]
+  },
+  {
+    "cvss": 9.1,
+    "exploitation": "exploited",
+    "fixed_version": "2.5",
+    "id": "ADV-010",
+    "patch_hours": 4,
+    "product": "Remote Helper",
+    "ranges": [
+      {
+        "max": "2.5"
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+asset_id,hostname,program_id,product,installed_version,advisory_id,fixed_version,cvss,exploitation,risk,patch_hours
+A1,eg-wor-01,P01,Acme Browser,1.9.10,ADV-001,1.10.0,9.8,exploited,98.0,3
+A3,eg-ser-03,P03,SecureAgent,3.0.0-rc.1,ADV-002,3.0.0,8.8,active,88.0,2
+A5,eg-wor-05,P05,LegacyDB Client,4.9.9,ADV-003,5.0.0,7.5,poc,31.5,4
+A7,eg-ser-07,P07,MultiTool,1.5.0,ADV-004,4.0.0,6.8,poc,38.08,2
+A8,eg-ser-08,P08,MultiTool,3.5.0,ADV-004,4.0.0,6.8,poc,47.6,2
+A2,eg-wor-02,P10,OldViewer,2.2.0,ADV-005,,9.0,active,72.0,1
+A3,eg-ser-03,P11,Acme Browser,1.8.4,ADV-001,1.10.0,9.8,exploited,98.0,3
+A4,eg-ser-04,P12,PDF Studio,6.1,ADV-006,7.0,7.0,poc,39.2,2
+A5,eg-wor-05,P13,ChatDesk,4.0,ADV-007,4.5,5.5,none,16.5,1
+A6,eg-lap-06,P14,Backup Console,7.0,ADV-008,8.0,8.2,active,32.8,3
+A7,eg-ser-07,P15,Linux Sync,1.0,ADV-009,1.1,6.0,none,24.0,1
+A8,eg-ser-08,P16,Remote Helper,2.0,ADV-010,2.5,9.1,exploited,91.0,4
+A1,eg-wor-01,P17,Acme Browser,1.7.0,ADV-001,1.10.0,9.8,exploited,98.0,3

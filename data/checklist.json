@@ -1,0 +1,107 @@
+[
+  {
+    "id": "C11",
+    "owner_role": "Application Owner",
+    "remediation_days": 30,
+    "title": "Unsupported software absent",
+    "weight": 4
+  },
+  {
+    "id": "C03",
+    "owner_role": "Network Security",
+    "remediation_days": 30,
+    "title": "Host firewall enabled",
+    "weight": 4
+  },
+  {
+    "id": "C13",
+    "owner_role": "Security Operations",
+    "remediation_days": 90,
+    "title": "USB restrictions applied",
+    "weight": 2
+  },
+  {
+    "id": "C06",
+    "owner_role": "Identity Team",
+    "remediation_days": 30,
+    "title": "Least privilege accounts",
+    "weight": 5
+  },
+  {
+    "id": "C04",
+    "owner_role": "Endpoint Engineering",
+    "remediation_days": 60,
+    "title": "Disk encryption enabled",
+    "weight": 4
+  },
+  {
+    "id": "C01",
+    "owner_role": "Patch Manager",
+    "remediation_days": 30,
+    "title": "Automatic security updates",
+    "weight": 5
+  },
+  {
+    "id": "C08",
+    "owner_role": "Endpoint Engineering",
+    "remediation_days": 90,
+    "title": "Secure boot enabled",
+    "weight": 3
+  },
+  {
+    "id": "C02",
+    "owner_role": "Security Operations",
+    "remediation_days": 30,
+    "title": "Endpoint protection enabled",
+    "weight": 5
+  },
+  {
+    "id": "C07",
+    "owner_role": "Security Operations",
+    "remediation_days": 30,
+    "title": "Application allowlisting",
+    "weight": 5
+  },
+  {
+    "id": "C10",
+    "owner_role": "Backup Operations",
+    "remediation_days": 60,
+    "title": "Backup agent healthy",
+    "weight": 3
+  },
+  {
+    "id": "C15",
+    "owner_role": "Infrastructure",
+    "remediation_days": 60,
+    "title": "Time synchronization healthy",
+    "weight": 2
+  },
+  {
+    "id": "C12",
+    "owner_role": "Endpoint Engineering",
+    "remediation_days": 60,
+    "title": "Browser hardening applied",
+    "weight": 3
+  },
+  {
+    "id": "C05",
+    "owner_role": "Endpoint Engineering",
+    "remediation_days": 60,
+    "title": "Screen lock policy",
+    "weight": 2
+  },
+  {
+    "id": "C14",
+    "owner_role": "Identity Team",
+    "remediation_days": 30,
+    "title": "Local admin reviewed",
+    "weight": 4
+  },
+  {
+    "id": "C09",
+    "owner_role": "Security Operations",
+    "remediation_days": 30,
+    "title": "Audit logging enabled",
+    "weight": 4
+  }
+]

@@ -1,0 +1,4257 @@
+{
+  "summary": {
+    "asset_count": 8,
+    "program_count": 60,
+    "advisory_count": 10,
+    "vulnerability_count": 13,
+    "allowed_count": 41,
+    "denied_count": 19,
+    "total_risk": 774.68
+  },
+  "assets": [
+    {
+      "controls": {
+        "C01": "pass",
+        "C02": "pass",
+        "C03": "pass",
+        "C04": "fail",
+        "C05": "pass",
+        "C06": "pass",
+        "C07": "pass",
+        "C08": "pass",
+        "C09": "pass",
+        "C10": "pass",
+        "C11": "fail",
+        "C12": "pass",
+        "C13": "pass",
+        "C14": "pass",
+        "C15": "pass"
+      },
+      "criticality": 5,
+      "hostname": "eg-wor-01",
+      "id": "A1",
+      "name": "eg-wor-01",
+      "os": "Windows 11 Enterprise",
+      "type": "workstation"
+    },
+    {
+      "controls": {
+        "C01": "fail",
+        "C02": "pass",
+        "C03": "pass",
+        "C04": "pass",
+        "C05": "pass",
+        "C06": "pass",
+        "C07": "pass",
+        "C08": "fail",
+        "C09": "pass",
+        "C10": "pass",
+        "C11": "pass",
+        "C12": "pass",
+        "C13": "pass",
+        "C14": "pass",
+        "C15": "fail"
+      },
+      "criticality": 4,
+      "hostname": "eg-wor-02",
+      "id": "A2",
+      "name": "eg-wor-02",
+      "os": "Windows 11 Enterprise",
+      "type": "workstation"
+    },
+    {
+      "controls": {
+        "C01": "pass",
+        "C02": "pass",
+        "C03": "pass",
+        "C04": "pass",
+        "C05": "fail",
+        "C06": "pass",
+        "C07": "pass",
+        "C08": "pass",
+        "C09": "pass",
+        "C10": "pass",
+        "C11": "pass",
+        "C12": "fail",
+        "C13": "pass",
+        "C14": "pass",
+        "C15": "pass"
+      },
+      "criticality": 5,
+      "hostname": "eg-ser-03",
+      "id": "A3",
+      "name": "eg-ser-03",
+      "os": "Windows Server 2022",
+      "type": "server"
+    },
+    {
+      "controls": {
+        "C01": "pass",
+        "C02": "fail",
+        "C03": "pass",
+        "C04": "pass",
+        "C05": "pass",
+        "C06": "pass",
+        "C07": "pass",
+        "C08": "pass",
+        "C09": "fail",
+        "C10": "pass",
+        "C11": "pass",
+        "C12": "pass",
+        "C13": "pass",
+        "C14": "pass",
+        "C15": "pass"
+      },
+      "criticality": 4,
+      "hostname": "eg-ser-04",
+      "id": "A4",
+      "name": "eg-ser-04",
+      "os": "Ubuntu 24.04 LTS",
+      "type": "server"
+    },
+    {
+      "controls": {
+        "C01": "pass",
+        "C02": "pass",
+        "C03": "pass",
+        "C04": "pass",
+        "C05": "pass",
+        "C06": "fail",
+        "C07": "pass",
+        "C08": "pass",
+        "C09": "pass",
+        "C10": "pass",
+        "C11": "pass",
+        "C12": "pass",
+        "C13": "fail",
+        "C14": "pass",
+        "C15": "pass"
+      },
+      "criticality": 3,
+      "hostname": "eg-wor-05",
+      "id": "A5",
+      "name": "eg-wor-05",
+      "os": "Windows 10 Enterprise",
+      "type": "workstation"
+    },
+    {
+      "controls": {
+        "C01": "pass",
+        "C02": "pass",
+        "C03": "fail",
+        "C04": "pass",
+        "C05": "pass",
+        "C06": "pass",
+        "C07": "pass",
+        "C08": "pass",
+        "C09": "pass",
+        "C10": "fail",
+        "C11": "pass",
+        "C12": "pass",
+        "C13": "pass",
+        "C14": "pass",
+        "C15": "pass"
+      },
+      "criticality": 2,
+      "hostname": "eg-lap-06",
+      "id": "A6",
+      "name": "eg-lap-06",
+      "os": "macOS 15",
+      "type": "laptop"
+    },
+    {
+      "controls": {
+        "C01": "pass",
+        "C02": "pass",
+        "C03": "pass",
+        "C04": "pass",
+        "C05": "pass",
+        "C06": "pass",
+        "C07": "fail",
+        "C08": "pass",
+        "C09": "pass",
+        "C10": "pass",
+        "C11": "pass",
+        "C12": "pass",
+        "C13": "pass",
+        "C14": "fail",
+        "C15": "pass"
+      },
+      "criticality": 4,
+      "hostname": "eg-ser-07",
+      "id": "A7",
+      "name": "eg-ser-07",
+      "os": "Ubuntu 22.04 LTS",
+      "type": "server"
+    },
+    {
+      "controls": {
+        "C01": "pass",
+        "C02": "pass",
+        "C03": "pass",
+        "C04": "fail",
+        "C05": "pass",
+        "C06": "pass",
+        "C07": "pass",
+        "C08": "pass",
+        "C09": "pass",
+        "C10": "pass",
+        "C11": "fail",
+        "C12": "pass",
+        "C13": "pass",
+        "C14": "pass",
+        "C15": "pass"
+      },
+      "criticality": 5,
+      "hostname": "eg-ser-08",
+      "id": "A8",
+      "name": "eg-ser-08",
+      "os": "Windows Server 2019",
+      "type": "server"
+    }
+  ],
+  "policy_decisions": [
+    {
+      "program_id": "P01",
+      "asset_id": "A1",
+      "name": "Acme Browser",
+      "path": "C:\\Program Files\\Acme\\browser.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "1.9.10",
+      "hash": "20e8a192340769717d7d6bd2cb8e62b683e7b2d1fb00f8a898fb0853f301fd26",
+      "sha256": "20e8a192340769717d7d6bd2cb8e62b683e7b2d1fb00f8a898fb0853f301fd26",
+      "decision": "deny",
+      "rule_id": "POL-001-BLOCKLIST",
+      "rule": "POL-001-BLOCKLIST",
+      "reason": "explicit blocklist",
+      "matched_rule": {
+        "id": "POL-001-BLOCKLIST",
+        "name": "explicit blocklist"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P02",
+      "asset_id": "A2",
+      "name": "Acme Browser",
+      "path": "C:\\Program Files\\Acme\\browser.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "1.10.0",
+      "hash": "f9339da2f4526e5b0e0d4cf096feeb0fc59382c9b3218f73aae11f4555e80e1b",
+      "sha256": "f9339da2f4526e5b0e0d4cf096feeb0fc59382c9b3218f73aae11f4555e80e1b",
+      "decision": "allow",
+      "rule_id": "POL-003-HASH-ALLOW",
+      "rule": "POL-003-HASH-ALLOW",
+      "reason": "approved cryptographic hash",
+      "matched_rule": {
+        "id": "POL-003-HASH-ALLOW",
+        "name": "approved cryptographic hash"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P03",
+      "asset_id": "A3",
+      "name": "SecureAgent",
+      "path": "C:\\Program Files\\SecureAgent\\agent.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "3.0.0-rc.1",
+      "hash": "8144e789029d1e2e9c561de74e918efacb96a9d43c1bd9358f4d911989c2e3cb",
+      "sha256": "8144e789029d1e2e9c561de74e918efacb96a9d43c1bd9358f4d911989c2e3cb",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P04",
+      "asset_id": "A4",
+      "name": "SecureAgent",
+      "path": "C:\\Program Files\\SecureAgent\\agent.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "3.0.0",
+      "hash": "743f1031a4f64bfbba27a2cc8c1faafcbcceb36806c17a5ea6d82cf480f9a61f",
+      "sha256": "743f1031a4f64bfbba27a2cc8c1faafcbcceb36806c17a5ea6d82cf480f9a61f",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P05",
+      "asset_id": "A5",
+      "name": "LegacyDB Client",
+      "path": "C:\\Program Files\\LegacyDB\\client.exe",
+      "signer": "Northwind Systems",
+      "publisher": "Northwind Systems",
+      "version": "4.9.9",
+      "hash": "12d8931e1c24015f1de76d20c88cd95ae9533861719d43fba4c2b1b6892a85b0",
+      "sha256": "12d8931e1c24015f1de76d20c88cd95ae9533861719d43fba4c2b1b6892a85b0",
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY",
+      "rule": "POL-005-DEFAULT-DENY",
+      "reason": "default deny",
+      "matched_rule": {
+        "id": "POL-005-DEFAULT-DENY",
+        "name": "default deny"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "not_matched",
+          "details": {
+            "trusted_publisher": false,
+            "trusted_path": true,
+            "minimum_version": null
+          }
+        },
+        {
+          "rule_id": "POL-005-DEFAULT-DENY",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P06",
+      "asset_id": "A6",
+      "name": "LegacyDB Client",
+      "path": "C:\\Program Files\\LegacyDB\\client.exe",
+      "signer": "Northwind Systems",
+      "publisher": "Northwind Systems",
+      "version": "5.0.0",
+      "hash": "b709b19740a28cb051a011a1a1064ff1b0ce55256ea5abf1a1613817fc536ca4",
+      "sha256": "b709b19740a28cb051a011a1a1064ff1b0ce55256ea5abf1a1613817fc536ca4",
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY",
+      "rule": "POL-005-DEFAULT-DENY",
+      "reason": "default deny",
+      "matched_rule": {
+        "id": "POL-005-DEFAULT-DENY",
+        "name": "default deny"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "not_matched",
+          "details": {
+            "trusted_publisher": false,
+            "trusted_path": true,
+            "minimum_version": null
+          }
+        },
+        {
+          "rule_id": "POL-005-DEFAULT-DENY",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P07",
+      "asset_id": "A7",
+      "name": "MultiTool",
+      "path": "C:\\Program Files\\MultiTool\\tool.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "1.5.0",
+      "hash": "38fcd069d7117f5b6fa0c6694d8a4971beb5d839acae9d18d0616903a66764ce",
+      "sha256": "38fcd069d7117f5b6fa0c6694d8a4971beb5d839acae9d18d0616903a66764ce",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P08",
+      "asset_id": "A8",
+      "name": "MultiTool",
+      "path": "C:\\Program Files\\MultiTool\\tool.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "3.5.0",
+      "hash": "9bdf3ae2541c0a5a70c4b2fdc10ed8faa341e0b49bb7cf764eb42f348b40f439",
+      "sha256": "9bdf3ae2541c0a5a70c4b2fdc10ed8faa341e0b49bb7cf764eb42f348b40f439",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P09",
+      "asset_id": "A1",
+      "name": "MultiTool",
+      "path": "C:\\Program Files\\MultiTool\\tool.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "2.5.0",
+      "hash": "b4a83447690e9b5e92f542c9726c461ff1756202d4a58f8eca7018c08b2a84d2",
+      "sha256": "b4a83447690e9b5e92f542c9726c461ff1756202d4a58f8eca7018c08b2a84d2",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P10",
+      "asset_id": "A2",
+      "name": "OldViewer",
+      "path": "C:\\Temp\\OldViewer\\viewer.exe",
+      "signer": "ArchiveWare",
+      "publisher": "ArchiveWare",
+      "version": "2.2.0",
+      "hash": "bab368fa4dc968ae74b678226a4faed5bba216f4e87c1df0f12eea84c3a19f19",
+      "sha256": "bab368fa4dc968ae74b678226a4faed5bba216f4e87c1df0f12eea84c3a19f19",
+      "decision": "deny",
+      "rule_id": "POL-002-WRITABLE-PATH",
+      "rule": "POL-002-WRITABLE-PATH",
+      "reason": "writable path without hash+path exception",
+      "matched_rule": {
+        "id": "POL-002-WRITABLE-PATH",
+        "name": "writable path without hash+path exception"
+      },
+      "risk_flags": [
+        "writable_path"
+      ],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P11",
+      "asset_id": "A3",
+      "name": "Acme Browser",
+      "path": "C:\\Program Files\\Acme\\browser.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "1.8.4",
+      "hash": "70d1ddd004eda72dd63a78ffdb284e2890c39877e55d8f9c37b44790114e5768",
+      "sha256": "70d1ddd004eda72dd63a78ffdb284e2890c39877e55d8f9c37b44790114e5768",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P12",
+      "asset_id": "A4",
+      "name": "PDF Studio",
+      "path": "C:\\Users\\Alex\\Downloads\\pdf.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "6.1",
+      "hash": "b31731c8b027c05058b7f003407817930f4862812aa3cb08a21789cb54976d84",
+      "sha256": "b31731c8b027c05058b7f003407817930f4862812aa3cb08a21789cb54976d84",
+      "decision": "deny",
+      "rule_id": "POL-002-WRITABLE-PATH",
+      "rule": "POL-002-WRITABLE-PATH",
+      "reason": "writable path without hash+path exception",
+      "matched_rule": {
+        "id": "POL-002-WRITABLE-PATH",
+        "name": "writable path without hash+path exception"
+      },
+      "risk_flags": [
+        "writable_path"
+      ],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P13",
+      "asset_id": "A5",
+      "name": "ChatDesk",
+      "path": "C:\\Users\\Alex\\AppData\\Local\\chat.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "4.0",
+      "hash": "f1800e4bca239a56a3895835555b3d3cf495810093318cdb9a92166ddb2a1333",
+      "sha256": "f1800e4bca239a56a3895835555b3d3cf495810093318cdb9a92166ddb2a1333",
+      "decision": "deny",
+      "rule_id": "POL-002-WRITABLE-PATH",
+      "rule": "POL-002-WRITABLE-PATH",
+      "reason": "writable path without hash+path exception",
+      "matched_rule": {
+        "id": "POL-002-WRITABLE-PATH",
+        "name": "writable path without hash+path exception"
+      },
+      "risk_flags": [
+        "writable_path"
+      ],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P14",
+      "asset_id": "A6",
+      "name": "Backup Console",
+      "path": "C:\\ProgramData\\Backup\\console.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "7.0",
+      "hash": "246cecdc7770b3b91f0a48ca324e37ad11be4788621a9d8e90bd05ae82a9222e",
+      "sha256": "246cecdc7770b3b91f0a48ca324e37ad11be4788621a9d8e90bd05ae82a9222e",
+      "decision": "deny",
+      "rule_id": "POL-002-WRITABLE-PATH",
+      "rule": "POL-002-WRITABLE-PATH",
+      "reason": "writable path without hash+path exception",
+      "matched_rule": {
+        "id": "POL-002-WRITABLE-PATH",
+        "name": "writable path without hash+path exception"
+      },
+      "risk_flags": [
+        "writable_path"
+      ],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P15",
+      "asset_id": "A7",
+      "name": "Linux Sync",
+      "path": "/tmp/linux-sync",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "1.0",
+      "hash": "ef21c4337bac29490ca1da31b84aaa7ce6c3c5b7e92a569ecc7a8d6534536751",
+      "sha256": "ef21c4337bac29490ca1da31b84aaa7ce6c3c5b7e92a569ecc7a8d6534536751",
+      "decision": "deny",
+      "rule_id": "POL-002-WRITABLE-PATH",
+      "rule": "POL-002-WRITABLE-PATH",
+      "reason": "writable path without hash+path exception",
+      "matched_rule": {
+        "id": "POL-002-WRITABLE-PATH",
+        "name": "writable path without hash+path exception"
+      },
+      "risk_flags": [
+        "writable_path"
+      ],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P16",
+      "asset_id": "A8",
+      "name": "Remote Helper",
+      "path": "C:\\Users\\Public\\helper.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "2.0",
+      "hash": "8b24b4a4062a5cc5592e768c368a4dc9c42fd71b48bc8464f699d3cb9c6068e9",
+      "sha256": "8b24b4a4062a5cc5592e768c368a4dc9c42fd71b48bc8464f699d3cb9c6068e9",
+      "decision": "deny",
+      "rule_id": "POL-002-WRITABLE-PATH",
+      "rule": "POL-002-WRITABLE-PATH",
+      "reason": "writable path without hash+path exception",
+      "matched_rule": {
+        "id": "POL-002-WRITABLE-PATH",
+        "name": "writable path without hash+path exception"
+      },
+      "risk_flags": [
+        "writable_path"
+      ],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P17",
+      "asset_id": "A1",
+      "name": "Acme Browser",
+      "path": "C:\\Program Files\\Acme\\browser.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "1.7.0",
+      "hash": "b887aeaaaf61a6edca2214dc29b47b842e2bec2f7c532dc933ec403831654e49",
+      "sha256": "b887aeaaaf61a6edca2214dc29b47b842e2bec2f7c532dc933ec403831654e49",
+      "decision": "deny",
+      "rule_id": "POL-001-BLOCKLIST",
+      "rule": "POL-001-BLOCKLIST",
+      "reason": "explicit blocklist",
+      "matched_rule": {
+        "id": "POL-001-BLOCKLIST",
+        "name": "explicit blocklist"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P18",
+      "asset_id": "A2",
+      "name": "Office Suite",
+      "path": "C:\\Program Files\\OfficeSuite\\office.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "12.4",
+      "hash": "8bb3c35b3f83454a6abc012c12d921cfa2952780a135bbc8424e3cf43d3007f3",
+      "sha256": "8bb3c35b3f83454a6abc012c12d921cfa2952780a135bbc8424e3cf43d3007f3",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P19",
+      "asset_id": "A3",
+      "name": "Metrics Collector",
+      "path": "C:\\Program Files\\Metrics\\collector.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "5.2",
+      "hash": "2842f976b77c4c88add4adaffcce2aac20550c8fd3c1a3863ab6db1b7c1fd5a3",
+      "sha256": "2842f976b77c4c88add4adaffcce2aac20550c8fd3c1a3863ab6db1b7c1fd5a3",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P20",
+      "asset_id": "A4",
+      "name": "Approved Portable",
+      "path": "C:\\Users\\Public\\Approved\\portable.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "2.1",
+      "hash": "43cb7c782aae139eb27cc634fa6cc3dbab64e12fde305a20967507facd3a62fb",
+      "sha256": "43cb7c782aae139eb27cc634fa6cc3dbab64e12fde305a20967507facd3a62fb",
+      "decision": "allow",
+      "rule_id": "POL-003-HASH-ALLOW",
+      "rule": "POL-003-HASH-ALLOW",
+      "reason": "approved cryptographic hash",
+      "matched_rule": {
+        "id": "POL-003-HASH-ALLOW",
+        "name": "approved cryptographic hash"
+      },
+      "risk_flags": [
+        "writable_path"
+      ],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "exception"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P21",
+      "asset_id": "A5",
+      "name": "Network Monitor",
+      "path": "C:\\Program Files\\NetworkMonitor\\app.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "6.9.0",
+      "hash": "4c20a32caf4911820574430767fe2f02ebc2efdc95ae0c3a18a64d8382418d0e",
+      "sha256": "4c20a32caf4911820574430767fe2f02ebc2efdc95ae0c3a18a64d8382418d0e",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P22",
+      "asset_id": "A6",
+      "name": "Archive Manager",
+      "path": "C:\\Program Files\\ArchiveManager\\app.exe",
+      "signer": "",
+      "publisher": "",
+      "version": "7.10.1",
+      "hash": "d14d52c9d5e5a69a68165fb7e87ce99c64d769e0b3e87934cd1d27cc379f2044",
+      "sha256": "d14d52c9d5e5a69a68165fb7e87ce99c64d769e0b3e87934cd1d27cc379f2044",
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY",
+      "rule": "POL-005-DEFAULT-DENY",
+      "reason": "default deny",
+      "matched_rule": {
+        "id": "POL-005-DEFAULT-DENY",
+        "name": "default deny"
+      },
+      "risk_flags": [
+        "unsigned"
+      ],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "not_matched",
+          "details": {
+            "trusted_publisher": false,
+            "trusted_path": true,
+            "minimum_version": null
+          }
+        },
+        {
+          "rule_id": "POL-005-DEFAULT-DENY",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P23",
+      "asset_id": "A7",
+      "name": "Certificate Utility",
+      "path": "C:\\Program Files\\CertificateUtility\\app.exe",
+      "signer": "Acrne Software",
+      "publisher": "Acrne Software",
+      "version": "8.0.2",
+      "hash": "33323784a9c8970b5a8b92bfac5405d12e45e52d6f3baf18fb30533b6ca6db1e",
+      "sha256": "33323784a9c8970b5a8b92bfac5405d12e45e52d6f3baf18fb30533b6ca6db1e",
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY",
+      "rule": "POL-005-DEFAULT-DENY",
+      "reason": "default deny",
+      "matched_rule": {
+        "id": "POL-005-DEFAULT-DENY",
+        "name": "default deny"
+      },
+      "risk_flags": [
+        "lookalike_publisher"
+      ],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "not_matched",
+          "details": {
+            "trusted_publisher": false,
+            "trusted_path": true,
+            "minimum_version": null
+          }
+        },
+        {
+          "rule_id": "POL-005-DEFAULT-DENY",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P24",
+      "asset_id": "A8",
+      "name": "Support Portal",
+      "path": "C:\\Program Files\\SupportPortal\\app.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "9.1.3",
+      "hash": "e1acb953ab7a2340d25f1aae4947d1c65c4c00a783302e1bfd5bfad273a22aaf",
+      "sha256": "e1acb953ab7a2340d25f1aae4947d1c65c4c00a783302e1bfd5bfad273a22aaf",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P25",
+      "asset_id": "A1",
+      "name": "Inventory Console",
+      "path": "C:\\Program Files\\InventoryConsole\\app.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "2.2.0",
+      "hash": "d830d938e628472946f57ad1810c17b20600059f80d467aa34cfc5125655ed9a",
+      "sha256": "d830d938e628472946f57ad1810c17b20600059f80d467aa34cfc5125655ed9a",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P26",
+      "asset_id": "A2",
+      "name": "Secure Shell Client",
+      "path": "C:\\Program Files\\SecureShellClient\\app.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "3.3.1",
+      "hash": "f9d351b6cec516953f39dedc7e2639e6d15e2b707633c7f168006d10d4b3deae",
+      "sha256": "f9d351b6cec516953f39dedc7e2639e6d15e2b707633c7f168006d10d4b3deae",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P27",
+      "asset_id": "A3",
+      "name": "Diagram Editor",
+      "path": "C:\\Program Files\\DiagramEditor\\app.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "4.4.2",
+      "hash": "f6e9ac0fcfc77c6393208e24de932505059417738d7c0c77cd5a8fdb740a1587",
+      "sha256": "f6e9ac0fcfc77c6393208e24de932505059417738d7c0c77cd5a8fdb740a1587",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P28",
+      "asset_id": "A4",
+      "name": "Log Explorer",
+      "path": "C:\\Program Files\\LogExplorer\\app.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "5.5.3",
+      "hash": "519f3e09a90d3dbdeade97428ec6b1b4b3eb64ef5cae3f5b575462a76c6b3f01",
+      "sha256": "519f3e09a90d3dbdeade97428ec6b1b4b3eb64ef5cae3f5b575462a76c6b3f01",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P29",
+      "asset_id": "A5",
+      "name": "Database Workbench",
+      "path": "C:\\Program Files\\DatabaseWorkbench\\app.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "6.6.0",
+      "hash": "8b19aa7cf9f9054ad93fefc8ac6bd6108b242137d2610d38a13edb3c104b907e",
+      "sha256": "8b19aa7cf9f9054ad93fefc8ac6bd6108b242137d2610d38a13edb3c104b907e",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P30",
+      "asset_id": "A6",
+      "name": "Code Review Client",
+      "path": "C:\\Program Files\\CodeReviewClient\\app.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "7.7.1",
+      "hash": "abf65fc269b90a9a9ea8503db87d4be37b8c6402610acd7822168d2e872babed",
+      "sha256": "abf65fc269b90a9a9ea8503db87d4be37b8c6402610acd7822168d2e872babed",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P31",
+      "asset_id": "A7",
+      "name": "Video Conference",
+      "path": "C:\\Program Files\\VideoConference\\app.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "8.8.2",
+      "hash": "61dc2dc60f936fcf8b0c93474cfea3d9d18b1d1bf58908b58b0ea48b99fd5d1e",
+      "sha256": "61dc2dc60f936fcf8b0c93474cfea3d9d18b1d1bf58908b58b0ea48b99fd5d1e",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P32",
+      "asset_id": "A8",
+      "name": "Password Manager",
+      "path": "C:\\Program Files\\PasswordManager\\app.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "9.9.3",
+      "hash": "34125ba8df09b99bd8b407695bf775f8f0fca3aa0eb42e648c8322025b7ba693",
+      "sha256": "34125ba8df09b99bd8b407695bf775f8f0fca3aa0eb42e648c8322025b7ba693",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P33",
+      "asset_id": "A1",
+      "name": "Network Monitor",
+      "path": "C:\\Program Files\\NetworkMonitor\\app.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "2.10.0",
+      "hash": "0b18d5daa50de0010843a15a7a7afc929f587a403d2412f7cb624a5e8e74a85b",
+      "sha256": "0b18d5daa50de0010843a15a7a7afc929f587a403d2412f7cb624a5e8e74a85b",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P34",
+      "asset_id": "A2",
+      "name": "Archive Manager",
+      "path": "C:\\Program Files\\ArchiveManager\\app.exe",
+      "signer": "",
+      "publisher": "",
+      "version": "3.0.1",
+      "hash": "0d340eb24060877af8a219c617eed013edcff2434cdaa069cb64717495d46910",
+      "sha256": "0d340eb24060877af8a219c617eed013edcff2434cdaa069cb64717495d46910",
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY",
+      "rule": "POL-005-DEFAULT-DENY",
+      "reason": "default deny",
+      "matched_rule": {
+        "id": "POL-005-DEFAULT-DENY",
+        "name": "default deny"
+      },
+      "risk_flags": [
+        "unsigned"
+      ],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "not_matched",
+          "details": {
+            "trusted_publisher": false,
+            "trusted_path": true,
+            "minimum_version": null
+          }
+        },
+        {
+          "rule_id": "POL-005-DEFAULT-DENY",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P35",
+      "asset_id": "A3",
+      "name": "Certificate Utility",
+      "path": "C:\\Program Files\\CertificateUtility\\app.exe",
+      "signer": "Acrne Software",
+      "publisher": "Acrne Software",
+      "version": "4.1.2",
+      "hash": "86ca280663e3642d49b0f5e5ae25650a44566715eb351e017e231a720963cc13",
+      "sha256": "86ca280663e3642d49b0f5e5ae25650a44566715eb351e017e231a720963cc13",
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY",
+      "rule": "POL-005-DEFAULT-DENY",
+      "reason": "default deny",
+      "matched_rule": {
+        "id": "POL-005-DEFAULT-DENY",
+        "name": "default deny"
+      },
+      "risk_flags": [
+        "lookalike_publisher"
+      ],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "not_matched",
+          "details": {
+            "trusted_publisher": false,
+            "trusted_path": true,
+            "minimum_version": null
+          }
+        },
+        {
+          "rule_id": "POL-005-DEFAULT-DENY",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P36",
+      "asset_id": "A4",
+      "name": "Support Portal",
+      "path": "C:\\Program Files\\SupportPortal\\app.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "5.2.3",
+      "hash": "2f5b691d9ddcaaccec05aadd8848d7829fa94d04c5431e9bf2ac979743addb82",
+      "sha256": "2f5b691d9ddcaaccec05aadd8848d7829fa94d04c5431e9bf2ac979743addb82",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P37",
+      "asset_id": "A5",
+      "name": "Inventory Console",
+      "path": "C:\\Program Files\\InventoryConsole\\app.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "6.3.0",
+      "hash": "01a651431a95291ce5aaea45c20b82690c39639f2b1c3a59440616cbf9d5b63e",
+      "sha256": "01a651431a95291ce5aaea45c20b82690c39639f2b1c3a59440616cbf9d5b63e",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P38",
+      "asset_id": "A6",
+      "name": "Secure Shell Client",
+      "path": "C:\\Program Files\\SecureShellClient\\app.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "7.4.1",
+      "hash": "034c93bbb8fce7b4441a11e38f1878e6f7a2550007a72e24deb6a9b3777424a0",
+      "sha256": "034c93bbb8fce7b4441a11e38f1878e6f7a2550007a72e24deb6a9b3777424a0",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P39",
+      "asset_id": "A7",
+      "name": "Diagram Editor",
+      "path": "C:\\Program Files\\DiagramEditor\\app.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "8.5.2",
+      "hash": "b0f2ec787477d6ed882a097f96a9a27813ae9dad24609a8a40ad65b14fc2f585",
+      "sha256": "b0f2ec787477d6ed882a097f96a9a27813ae9dad24609a8a40ad65b14fc2f585",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P40",
+      "asset_id": "A8",
+      "name": "Log Explorer",
+      "path": "C:\\Program Files\\LogExplorer\\app.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "9.6.3",
+      "hash": "276e152aed77918370d0cdd64695a6e9300e62cba6373a69f3126a453247c9b4",
+      "sha256": "276e152aed77918370d0cdd64695a6e9300e62cba6373a69f3126a453247c9b4",
+      "decision": "allow",
+      "rule_id": "POL-003-HASH-ALLOW",
+      "rule": "POL-003-HASH-ALLOW",
+      "reason": "approved cryptographic hash",
+      "matched_rule": {
+        "id": "POL-003-HASH-ALLOW",
+        "name": "approved cryptographic hash"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P41",
+      "asset_id": "A1",
+      "name": "Database Workbench",
+      "path": "C:\\Program Files\\DatabaseWorkbench\\app.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "2.7.0",
+      "hash": "e4936eea538c76071016b3aef5f8c33ce59d3535c645baaf106f64269ae43f20",
+      "sha256": "e4936eea538c76071016b3aef5f8c33ce59d3535c645baaf106f64269ae43f20",
+      "decision": "deny",
+      "rule_id": "POL-001-BLOCKLIST",
+      "rule": "POL-001-BLOCKLIST",
+      "reason": "explicit blocklist",
+      "matched_rule": {
+        "id": "POL-001-BLOCKLIST",
+        "name": "explicit blocklist"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P42",
+      "asset_id": "A2",
+      "name": "Code Review Client",
+      "path": "C:\\Program Files\\CodeReviewClient\\app.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "3.8.1",
+      "hash": "d48744967c09b8f8ea7c617c2f020355d457b73be305f1b01bcc05da142d9b46",
+      "sha256": "d48744967c09b8f8ea7c617c2f020355d457b73be305f1b01bcc05da142d9b46",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P43",
+      "asset_id": "A3",
+      "name": "Video Conference",
+      "path": "C:\\Program Files\\VideoConference\\app.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "4.9.2",
+      "hash": "166a3621aa01a943b8117cd78f76acfa2783efddbbe33185e6dc84223b79560c",
+      "sha256": "166a3621aa01a943b8117cd78f76acfa2783efddbbe33185e6dc84223b79560c",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P44",
+      "asset_id": "A4",
+      "name": "Password Manager",
+      "path": "C:\\Program Files\\PasswordManager\\app.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "5.10.3",
+      "hash": "27e95276e4f0c71d8e7faa69997f1acf36cf59879e96b265be6e984df78b761e",
+      "sha256": "27e95276e4f0c71d8e7faa69997f1acf36cf59879e96b265be6e984df78b761e",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P45",
+      "asset_id": "A5",
+      "name": "Network Monitor",
+      "path": "C:\\Program Files\\NetworkMonitor\\app.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "6.0.0",
+      "hash": "78138a11641334f788c5a36cf407b1192d35d9e4b338bf4d03e2d06833e92d7d",
+      "sha256": "78138a11641334f788c5a36cf407b1192d35d9e4b338bf4d03e2d06833e92d7d",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P46",
+      "asset_id": "A6",
+      "name": "Archive Manager",
+      "path": "C:\\Program Files\\ArchiveManager\\app.exe",
+      "signer": "",
+      "publisher": "",
+      "version": "7.1.1",
+      "hash": "5d07510a3961c7b6d59eda50ba45efb46cb83db4e621e2970adfb318917a9032",
+      "sha256": "5d07510a3961c7b6d59eda50ba45efb46cb83db4e621e2970adfb318917a9032",
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY",
+      "rule": "POL-005-DEFAULT-DENY",
+      "reason": "default deny",
+      "matched_rule": {
+        "id": "POL-005-DEFAULT-DENY",
+        "name": "default deny"
+      },
+      "risk_flags": [
+        "unsigned"
+      ],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "not_matched",
+          "details": {
+            "trusted_publisher": false,
+            "trusted_path": true,
+            "minimum_version": null
+          }
+        },
+        {
+          "rule_id": "POL-005-DEFAULT-DENY",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P47",
+      "asset_id": "A7",
+      "name": "Certificate Utility",
+      "path": "C:\\Program Files\\CertificateUtility\\app.exe",
+      "signer": "Acrne Software",
+      "publisher": "Acrne Software",
+      "version": "8.2.2",
+      "hash": "a29d66752b6ce9d720783547db735bd4d90a7ac7ea5295230b90fdc3fc0840c6",
+      "sha256": "a29d66752b6ce9d720783547db735bd4d90a7ac7ea5295230b90fdc3fc0840c6",
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY",
+      "rule": "POL-005-DEFAULT-DENY",
+      "reason": "default deny",
+      "matched_rule": {
+        "id": "POL-005-DEFAULT-DENY",
+        "name": "default deny"
+      },
+      "risk_flags": [
+        "lookalike_publisher"
+      ],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "not_matched",
+          "details": {
+            "trusted_publisher": false,
+            "trusted_path": true,
+            "minimum_version": null
+          }
+        },
+        {
+          "rule_id": "POL-005-DEFAULT-DENY",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P48",
+      "asset_id": "A8",
+      "name": "Support Portal",
+      "path": "C:\\Program Files\\SupportPortal\\app.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "9.3.3",
+      "hash": "bc0bca29fbdb20d547287d75f86f2397c13b38a7416e92112897d50fc9fbc8f7",
+      "sha256": "bc0bca29fbdb20d547287d75f86f2397c13b38a7416e92112897d50fc9fbc8f7",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P49",
+      "asset_id": "A1",
+      "name": "Inventory Console",
+      "path": "C:\\Program Files\\InventoryConsole\\app.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "2.4.0",
+      "hash": "b03c57f69de71ed0b6b186fb9d302c5535aff12aa7a5170aea7a8dec8ece1dd8",
+      "sha256": "b03c57f69de71ed0b6b186fb9d302c5535aff12aa7a5170aea7a8dec8ece1dd8",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P50",
+      "asset_id": "A2",
+      "name": "Secure Shell Client",
+      "path": "C:\\Program Files\\SecureShellClient\\app.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "3.5.1",
+      "hash": "3fe28cab318d87e9ab7b140a6de5fbb22db8e2d5b37c9da39717b64eecf0fe31",
+      "sha256": "3fe28cab318d87e9ab7b140a6de5fbb22db8e2d5b37c9da39717b64eecf0fe31",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P51",
+      "asset_id": "A3",
+      "name": "Diagram Editor",
+      "path": "C:\\Program Files\\DiagramEditor\\app.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "4.6.2",
+      "hash": "41cb588c0d189262a96aad097c3bc35dd902fd626cf59f75ce102e50f0553543",
+      "sha256": "41cb588c0d189262a96aad097c3bc35dd902fd626cf59f75ce102e50f0553543",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P52",
+      "asset_id": "A4",
+      "name": "Log Explorer",
+      "path": "C:\\Program Files\\LogExplorer\\app.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "5.7.3",
+      "hash": "d0496884d43dfaceab49809ec79de158e7513e2dc0f13b99c96e1c0f83a9d390",
+      "sha256": "d0496884d43dfaceab49809ec79de158e7513e2dc0f13b99c96e1c0f83a9d390",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P53",
+      "asset_id": "A5",
+      "name": "Database Workbench",
+      "path": "C:\\Program Files\\DatabaseWorkbench\\app.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "6.8.0",
+      "hash": "3e4a7efa8e96bb062a569eaec8d0ca82384c79ceae8594c1770ac3cc44cc59f8",
+      "sha256": "3e4a7efa8e96bb062a569eaec8d0ca82384c79ceae8594c1770ac3cc44cc59f8",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P54",
+      "asset_id": "A6",
+      "name": "Code Review Client",
+      "path": "C:\\Program Files\\CodeReviewClient\\app.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "7.9.1",
+      "hash": "00a6fa0b7ad4a0b52d8e994cdbab6526f5e2d8b3da690c5a50fc24defad9fcc8",
+      "sha256": "00a6fa0b7ad4a0b52d8e994cdbab6526f5e2d8b3da690c5a50fc24defad9fcc8",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P55",
+      "asset_id": "A7",
+      "name": "Video Conference",
+      "path": "C:\\Program Files\\VideoConference\\app.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "8.10.2",
+      "hash": "8aa9f86acaa443bdd44a8d47a8d2dacc59e24b2ab6f1fa54537ccb1fd7a7292a",
+      "sha256": "8aa9f86acaa443bdd44a8d47a8d2dacc59e24b2ab6f1fa54537ccb1fd7a7292a",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P56",
+      "asset_id": "A8",
+      "name": "Password Manager",
+      "path": "C:\\Program Files\\PasswordManager\\app.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "9.0.3",
+      "hash": "25329a77b7491bdfcd1d4aeb7e328897312aa04f99cd27f2d0596bebd935f5ed",
+      "sha256": "25329a77b7491bdfcd1d4aeb7e328897312aa04f99cd27f2d0596bebd935f5ed",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P57",
+      "asset_id": "A1",
+      "name": "Network Monitor",
+      "path": "C:\\Program Files\\NetworkMonitor\\app.exe",
+      "signer": "Acme Software",
+      "publisher": "Acme Software",
+      "version": "2.1.0",
+      "hash": "11c98a07a4750246e7f415508fd609dc81d107f7734e7051cd829b817adfdf1f",
+      "sha256": "11c98a07a4750246e7f415508fd609dc81d107f7734e7051cd829b817adfdf1f",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P58",
+      "asset_id": "A2",
+      "name": "Archive Manager",
+      "path": "C:\\Program Files\\ArchiveManager\\app.exe",
+      "signer": "",
+      "publisher": "",
+      "version": "3.2.1",
+      "hash": "fd577d71cef373b8e327fa7188492c659be76c2b02b6ff27aa07c091f67120d7",
+      "sha256": "fd577d71cef373b8e327fa7188492c659be76c2b02b6ff27aa07c091f67120d7",
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY",
+      "rule": "POL-005-DEFAULT-DENY",
+      "reason": "default deny",
+      "matched_rule": {
+        "id": "POL-005-DEFAULT-DENY",
+        "name": "default deny"
+      },
+      "risk_flags": [
+        "unsigned"
+      ],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "not_matched",
+          "details": {
+            "trusted_publisher": false,
+            "trusted_path": true,
+            "minimum_version": null
+          }
+        },
+        {
+          "rule_id": "POL-005-DEFAULT-DENY",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P59",
+      "asset_id": "A3",
+      "name": "Certificate Utility",
+      "path": "C:\\Program Files\\CertificateUtility\\app.exe",
+      "signer": "Acrne Software",
+      "publisher": "Acrne Software",
+      "version": "4.3.2",
+      "hash": "2b6177acd56679a3ae5792dea8a470101956b39677a2c1552b274620b38b7212",
+      "sha256": "2b6177acd56679a3ae5792dea8a470101956b39677a2c1552b274620b38b7212",
+      "decision": "deny",
+      "rule_id": "POL-005-DEFAULT-DENY",
+      "rule": "POL-005-DEFAULT-DENY",
+      "reason": "default deny",
+      "matched_rule": {
+        "id": "POL-005-DEFAULT-DENY",
+        "name": "default deny"
+      },
+      "risk_flags": [
+        "lookalike_publisher"
+      ],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "not_matched",
+          "details": {
+            "trusted_publisher": false,
+            "trusted_path": true,
+            "minimum_version": null
+          }
+        },
+        {
+          "rule_id": "POL-005-DEFAULT-DENY",
+          "outcome": "matched"
+        }
+      ]
+    },
+    {
+      "program_id": "P60",
+      "asset_id": "A4",
+      "name": "Support Portal",
+      "path": "C:\\Program Files\\SupportPortal\\app.exe",
+      "signer": "Trusted Tools",
+      "publisher": "Trusted Tools",
+      "version": "5.4.3",
+      "hash": "11aae868b8ffaa8ceb39298cd91d331392005be2fa2e5a333afc9feed9e517d2",
+      "sha256": "11aae868b8ffaa8ceb39298cd91d331392005be2fa2e5a333afc9feed9e517d2",
+      "decision": "allow",
+      "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "rule": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+      "reason": "trusted publisher, path, and minimum version",
+      "matched_rule": {
+        "id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+        "name": "trusted publisher, path, and minimum version"
+      },
+      "risk_flags": [],
+      "reasoning_chain": [
+        {
+          "rule_id": "POL-001-BLOCKLIST",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-002-WRITABLE-PATH",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-003-HASH-ALLOW",
+          "outcome": "not_matched"
+        },
+        {
+          "rule_id": "POL-004-TRUSTED-PUBLISHER-PATH-VERSION",
+          "outcome": "matched"
+        }
+      ]
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "program_id": "P01",
+      "asset_id": "A1",
+      "hostname": "eg-wor-01",
+      "product": "Acme Browser",
+      "installed_version": "1.9.10",
+      "advisory_id": "ADV-001",
+      "fixed_version": "1.10.0",
+      "patch_hours": 3,
+      "cvss": 9.8,
+      "exploitation": "exploited",
+      "risk": 98.0,
+      "risk_explanation": {
+        "formula": "CVSS × exploitation multiplier × asset criticality",
+        "cvss": 9.8,
+        "exploitation": "exploited",
+        "exploitation_multiplier": 2.0,
+        "criticality": 5,
+        "calculation": "9.8 × 2.0 × 5",
+        "risk": 98.0
+      }
+    },
+    {
+      "program_id": "P03",
+      "asset_id": "A3",
+      "hostname": "eg-ser-03",
+      "product": "SecureAgent",
+      "installed_version": "3.0.0-rc.1",
+      "advisory_id": "ADV-002",
+      "fixed_version": "3.0.0",
+      "patch_hours": 2,
+      "cvss": 8.8,
+      "exploitation": "active",
+      "risk": 88.0,
+      "risk_explanation": {
+        "formula": "CVSS × exploitation multiplier × asset criticality",
+        "cvss": 8.8,
+        "exploitation": "active",
+        "exploitation_multiplier": 2.0,
+        "criticality": 5,
+        "calculation": "8.8 × 2.0 × 5",
+        "risk": 88.0
+      }
+    },
+    {
+      "program_id": "P05",
+      "asset_id": "A5",
+      "hostname": "eg-wor-05",
+      "product": "LegacyDB Client",
+      "installed_version": "4.9.9",
+      "advisory_id": "ADV-003",
+      "fixed_version": "5.0.0",
+      "patch_hours": 4,
+      "cvss": 7.5,
+      "exploitation": "poc",
+      "risk": 31.5,
+      "risk_explanation": {
+        "formula": "CVSS × exploitation multiplier × asset criticality",
+        "cvss": 7.5,
+        "exploitation": "poc",
+        "exploitation_multiplier": 1.4,
+        "criticality": 3,
+        "calculation": "7.5 × 1.4 × 3",
+        "risk": 31.5
+      }
+    },
+    {
+      "program_id": "P07",
+      "asset_id": "A7",
+      "hostname": "eg-ser-07",
+      "product": "MultiTool",
+      "installed_version": "1.5.0",
+      "advisory_id": "ADV-004",
+      "fixed_version": "4.0.0",
+      "patch_hours": 2,
+      "cvss": 6.8,
+      "exploitation": "poc",
+      "risk": 38.08,
+      "risk_explanation": {
+        "formula": "CVSS × exploitation multiplier × asset criticality",
+        "cvss": 6.8,
+        "exploitation": "poc",
+        "exploitation_multiplier": 1.4,
+        "criticality": 4,
+        "calculation": "6.8 × 1.4 × 4",
+        "risk": 38.08
+      }
+    },
+    {
+      "program_id": "P08",
+      "asset_id": "A8",
+      "hostname": "eg-ser-08",
+      "product": "MultiTool",
+      "installed_version": "3.5.0",
+      "advisory_id": "ADV-004",
+      "fixed_version": "4.0.0",
+      "patch_hours": 2,
+      "cvss": 6.8,
+      "exploitation": "poc",
+      "risk": 47.6,
+      "risk_explanation": {
+        "formula": "CVSS × exploitation multiplier × asset criticality",
+        "cvss": 6.8,
+        "exploitation": "poc",
+        "exploitation_multiplier": 1.4,
+        "criticality": 5,
+        "calculation": "6.8 × 1.4 × 5",
+        "risk": 47.6
+      }
+    },
+    {
+      "program_id": "P10",
+      "asset_id": "A2",
+      "hostname": "eg-wor-02",
+      "product": "OldViewer",
+      "installed_version": "2.2.0",
+      "advisory_id": "ADV-005",
+      "fixed_version": null,
+      "patch_hours": 1,
+      "cvss": 9.0,
+      "exploitation": "active",
+      "risk": 72.0,
+      "risk_explanation": {
+        "formula": "CVSS × exploitation multiplier × asset criticality",
+        "cvss": 9.0,
+        "exploitation": "active",
+        "exploitation_multiplier": 2.0,
+        "criticality": 4,
+        "calculation": "9.0 × 2.0 × 4",
+        "risk": 72.0
+      }
+    },
+    {
+      "program_id": "P11",
+      "asset_id": "A3",
+      "hostname": "eg-ser-03",
+      "product": "Acme Browser",
+      "installed_version": "1.8.4",
+      "advisory_id": "ADV-001",
+      "fixed_version": "1.10.0",
+      "patch_hours": 3,
+      "cvss": 9.8,
+      "exploitation": "exploited",
+      "risk": 98.0,
+      "risk_explanation": {
+        "formula": "CVSS × exploitation multiplier × asset criticality",
+        "cvss": 9.8,
+        "exploitation": "exploited",
+        "exploitation_multiplier": 2.0,
+        "criticality": 5,
+        "calculation": "9.8 × 2.0 × 5",
+        "risk": 98.0
+      }
+    },
+    {
+      "program_id": "P12",
+      "asset_id": "A4",
+      "hostname": "eg-ser-04",
+      "product": "PDF Studio",
+      "installed_version": "6.1",
+      "advisory_id": "ADV-006",
+      "fixed_version": "7.0",
+      "patch_hours": 2,
+      "cvss": 7.0,
+      "exploitation": "poc",
+      "risk": 39.2,
+      "risk_explanation": {
+        "formula": "CVSS × exploitation multiplier × asset criticality",
+        "cvss": 7.0,
+        "exploitation": "poc",
+        "exploitation_multiplier": 1.4,
+        "criticality": 4,
+        "calculation": "7.0 × 1.4 × 4",
+        "risk": 39.2
+      }
+    },
+    {
+      "program_id": "P13",
+      "asset_id": "A5",
+      "hostname": "eg-wor-05",
+      "product": "ChatDesk",
+      "installed_version": "4.0",
+      "advisory_id": "ADV-007",
+      "fixed_version": "4.5",
+      "patch_hours": 1,
+      "cvss": 5.5,
+      "exploitation": "none",
+      "risk": 16.5,
+      "risk_explanation": {
+        "formula": "CVSS × exploitation multiplier × asset criticality",
+        "cvss": 5.5,
+        "exploitation": "none",
+        "exploitation_multiplier": 1.0,
+        "criticality": 3,
+        "calculation": "5.5 × 1.0 × 3",
+        "risk": 16.5
+      }
+    },
+    {
+      "program_id": "P14",
+      "asset_id": "A6",
+      "hostname": "eg-lap-06",
+      "product": "Backup Console",
+      "installed_version": "7.0",
+      "advisory_id": "ADV-008",
+      "fixed_version": "8.0",
+      "patch_hours": 3,
+      "cvss": 8.2,
+      "exploitation": "active",
+      "risk": 32.8,
+      "risk_explanation": {
+        "formula": "CVSS × exploitation multiplier × asset criticality",
+        "cvss": 8.2,
+        "exploitation": "active",
+        "exploitation_multiplier": 2.0,
+        "criticality": 2,
+        "calculation": "8.2 × 2.0 × 2",
+        "risk": 32.8
+      }
+    },
+    {
+      "program_id": "P15",
+      "asset_id": "A7",
+      "hostname": "eg-ser-07",
+      "product": "Linux Sync",
+      "installed_version": "1.0",
+      "advisory_id": "ADV-009",
+      "fixed_version": "1.1",
+      "patch_hours": 1,
+      "cvss": 6.0,
+      "exploitation": "none",
+      "risk": 24.0,
+      "risk_explanation": {
+        "formula": "CVSS × exploitation multiplier × asset criticality",
+        "cvss": 6.0,
+        "exploitation": "none",
+        "exploitation_multiplier": 1.0,
+        "criticality": 4,
+        "calculation": "6.0 × 1.0 × 4",
+        "risk": 24.0
+      }
+    },
+    {
+      "program_id": "P16",
+      "asset_id": "A8",
+      "hostname": "eg-ser-08",
+      "product": "Remote Helper",
+      "installed_version": "2.0",
+      "advisory_id": "ADV-010",
+      "fixed_version": "2.5",
+      "patch_hours": 4,
+      "cvss": 9.1,
+      "exploitation": "exploited",
+      "risk": 91.0,
+      "risk_explanation": {
+        "formula": "CVSS × exploitation multiplier × asset criticality",
+        "cvss": 9.1,
+        "exploitation": "exploited",
+        "exploitation_multiplier": 2.0,
+        "criticality": 5,
+        "calculation": "9.1 × 2.0 × 5",
+        "risk": 91.0
+      }
+    },
+    {
+      "program_id": "P17",
+      "asset_id": "A1",
+      "hostname": "eg-wor-01",
+      "product": "Acme Browser",
+      "installed_version": "1.7.0",
+      "advisory_id": "ADV-001",
+      "fixed_version": "1.10.0",
+      "patch_hours": 3,
+      "cvss": 9.8,
+      "exploitation": "exploited",
+      "risk": 98.0,
+      "risk_explanation": {
+        "formula": "CVSS × exploitation multiplier × asset criticality",
+        "cvss": 9.8,
+        "exploitation": "exploited",
+        "exploitation_multiplier": 2.0,
+        "criticality": 5,
+        "calculation": "9.8 × 2.0 × 5",
+        "risk": 98.0
+      }
+    }
+  ],
+  "patch_candidates": [
+    {
+      "id": "A1:Acme Browser:1.10.0",
+      "asset_id": "A1",
+      "hostname": "eg-wor-01",
+      "product": "Acme Browser",
+      "fixed_version": "1.10.0",
+      "hours": 3,
+      "risk": 196.0,
+      "advisory_ids": [
+        "ADV-001",
+        "ADV-001"
+      ]
+    },
+    {
+      "id": "A3:Acme Browser:1.10.0",
+      "asset_id": "A3",
+      "hostname": "eg-ser-03",
+      "product": "Acme Browser",
+      "fixed_version": "1.10.0",
+      "hours": 3,
+      "risk": 98.0,
+      "advisory_ids": [
+        "ADV-001"
+      ]
+    },
+    {
+      "id": "A3:SecureAgent:3.0.0",
+      "asset_id": "A3",
+      "hostname": "eg-ser-03",
+      "product": "SecureAgent",
+      "fixed_version": "3.0.0",
+      "hours": 2,
+      "risk": 88.0,
+      "advisory_ids": [
+        "ADV-002"
+      ]
+    },
+    {
+      "id": "A4:PDF Studio:7.0",
+      "asset_id": "A4",
+      "hostname": "eg-ser-04",
+      "product": "PDF Studio",
+      "fixed_version": "7.0",
+      "hours": 2,
+      "risk": 39.2,
+      "advisory_ids": [
+        "ADV-006"
+      ]
+    },
+    {
+      "id": "A5:ChatDesk:4.5",
+      "asset_id": "A5",
+      "hostname": "eg-wor-05",
+      "product": "ChatDesk",
+      "fixed_version": "4.5",
+      "hours": 1,
+      "risk": 16.5,
+      "advisory_ids": [
+        "ADV-007"
+      ]
+    },
+    {
+      "id": "A5:LegacyDB Client:5.0.0",
+      "asset_id": "A5",
+      "hostname": "eg-wor-05",
+      "product": "LegacyDB Client",
+      "fixed_version": "5.0.0",
+      "hours": 4,
+      "risk": 31.5,
+      "advisory_ids": [
+        "ADV-003"
+      ]
+    },
+    {
+      "id": "A6:Backup Console:8.0",
+      "asset_id": "A6",
+      "hostname": "eg-lap-06",
+      "product": "Backup Console",
+      "fixed_version": "8.0",
+      "hours": 3,
+      "risk": 32.8,
+      "advisory_ids": [
+        "ADV-008"
+      ]
+    },
+    {
+      "id": "A7:Linux Sync:1.1",
+      "asset_id": "A7",
+      "hostname": "eg-ser-07",
+      "product": "Linux Sync",
+      "fixed_version": "1.1",
+      "hours": 1,
+      "risk": 24.0,
+      "advisory_ids": [
+        "ADV-009"
+      ]
+    },
+    {
+      "id": "A7:MultiTool:4.0.0",
+      "asset_id": "A7",
+      "hostname": "eg-ser-07",
+      "product": "MultiTool",
+      "fixed_version": "4.0.0",
+      "hours": 2,
+      "risk": 38.08,
+      "advisory_ids": [
+        "ADV-004"
+      ]
+    },
+    {
+      "id": "A8:MultiTool:4.0.0",
+      "asset_id": "A8",
+      "hostname": "eg-ser-08",
+      "product": "MultiTool",
+      "fixed_version": "4.0.0",
+      "hours": 2,
+      "risk": 47.6,
+      "advisory_ids": [
+        "ADV-004"
+      ]
+    },
+    {
+      "id": "A8:Remote Helper:2.5",
+      "asset_id": "A8",
+      "hostname": "eg-ser-08",
+      "product": "Remote Helper",
+      "fixed_version": "2.5",
+      "hours": 4,
+      "risk": 91.0,
+      "advisory_ids": [
+        "ADV-010"
+      ]
+    }
+  ],
+  "schedule": {
+    "scheduled": {
+      "sat-night": [
+        {
+          "id": "A1:Acme Browser:1.10.0",
+          "asset_id": "A1",
+          "hostname": "eg-wor-01",
+          "product": "Acme Browser",
+          "fixed_version": "1.10.0",
+          "hours": 3,
+          "risk": 196.0,
+          "advisory_ids": [
+            "ADV-001",
+            "ADV-001"
+          ],
+          "window_id": "sat-night"
+        },
+        {
+          "id": "A3:SecureAgent:3.0.0",
+          "asset_id": "A3",
+          "hostname": "eg-ser-03",
+          "product": "SecureAgent",
+          "fixed_version": "3.0.0",
+          "hours": 2,
+          "risk": 88.0,
+          "advisory_ids": [
+            "ADV-002"
+          ],
+          "window_id": "sat-night"
+        }
+      ],
+      "sun-night": [
+        {
+          "id": "A3:Acme Browser:1.10.0",
+          "asset_id": "A3",
+          "hostname": "eg-ser-03",
+          "product": "Acme Browser",
+          "fixed_version": "1.10.0",
+          "hours": 3,
+          "risk": 98.0,
+          "advisory_ids": [
+            "ADV-001"
+          ],
+          "window_id": "sun-night"
+        }
+      ]
+    },
+    "selected": [
+      {
+        "id": "A1:Acme Browser:1.10.0",
+        "asset_id": "A1",
+        "hostname": "eg-wor-01",
+        "product": "Acme Browser",
+        "fixed_version": "1.10.0",
+        "hours": 3,
+        "risk": 196.0,
+        "advisory_ids": [
+          "ADV-001",
+          "ADV-001"
+        ],
+        "window_id": "sat-night"
+      },
+      {
+        "id": "A3:Acme Browser:1.10.0",
+        "asset_id": "A3",
+        "hostname": "eg-ser-03",
+        "product": "Acme Browser",
+        "fixed_version": "1.10.0",
+        "hours": 3,
+        "risk": 98.0,
+        "advisory_ids": [
+          "ADV-001"
+        ],
+        "window_id": "sun-night"
+      },
+      {
+        "id": "A3:SecureAgent:3.0.0",
+        "asset_id": "A3",
+        "hostname": "eg-ser-03",
+        "product": "SecureAgent",
+        "fixed_version": "3.0.0",
+        "hours": 2,
+        "risk": 88.0,
+        "advisory_ids": [
+          "ADV-002"
+        ],
+        "window_id": "sat-night"
+      }
+    ],
+    "selected_ids": [
+      "A1:Acme Browser:1.10.0",
+      "A3:Acme Browser:1.10.0",
+      "A3:SecureAgent:3.0.0"
+    ],
+    "deferred": [
+      {
+        "id": "A4:PDF Studio:7.0",
+        "asset_id": "A4",
+        "hostname": "eg-ser-04",
+        "product": "PDF Studio",
+        "fixed_version": "7.0",
+        "hours": 2,
+        "risk": 39.2,
+        "advisory_ids": [
+          "ADV-006"
+        ]
+      },
+      {
+        "id": "A5:ChatDesk:4.5",
+        "asset_id": "A5",
+        "hostname": "eg-wor-05",
+        "product": "ChatDesk",
+        "fixed_version": "4.5",
+        "hours": 1,
+        "risk": 16.5,
+        "advisory_ids": [
+          "ADV-007"
+        ]
+      },
+      {
+        "id": "A5:LegacyDB Client:5.0.0",
+        "asset_id": "A5",
+        "hostname": "eg-wor-05",
+        "product": "LegacyDB Client",
+        "fixed_version": "5.0.0",
+        "hours": 4,
+        "risk": 31.5,
+        "advisory_ids": [
+          "ADV-003"
+        ]
+      },
+      {
+        "id": "A6:Backup Console:8.0",
+        "asset_id": "A6",
+        "hostname": "eg-lap-06",
+        "product": "Backup Console",
+        "fixed_version": "8.0",
+        "hours": 3,
+        "risk": 32.8,
+        "advisory_ids": [
+          "ADV-008"
+        ]
+      },
+      {
+        "id": "A7:Linux Sync:1.1",
+        "asset_id": "A7",
+        "hostname": "eg-ser-07",
+        "product": "Linux Sync",
+        "fixed_version": "1.1",
+        "hours": 1,
+        "risk": 24.0,
+        "advisory_ids": [
+          "ADV-009"
+        ]
+      },
+      {
+        "id": "A7:MultiTool:4.0.0",
+        "asset_id": "A7",
+        "hostname": "eg-ser-07",
+        "product": "MultiTool",
+        "fixed_version": "4.0.0",
+        "hours": 2,
+        "risk": 38.08,
+        "advisory_ids": [
+          "ADV-004"
+        ]
+      },
+      {
+        "id": "A8:MultiTool:4.0.0",
+        "asset_id": "A8",
+        "hostname": "eg-ser-08",
+        "product": "MultiTool",
+        "fixed_version": "4.0.0",
+        "hours": 2,
+        "risk": 47.6,
+        "advisory_ids": [
+          "ADV-004"
+        ]
+      },
+      {
+        "id": "A8:Remote Helper:2.5",
+        "asset_id": "A8",
+        "hostname": "eg-ser-08",
+        "product": "Remote Helper",
+        "fixed_version": "2.5",
+        "hours": 4,
+        "risk": 91.0,
+        "advisory_ids": [
+          "ADV-010"
+        ]
+      }
+    ],
+    "total_risk": 382.0,
+    "total_available_risk": 702.68,
+    "risk_covered_percent": 54.36,
+    "used_hours": {
+      "sat-night": 5.0,
+      "sun-night": 3.0
+    }
+  },
+  "greedy_schedule": {
+    "scheduled": {
+      "sat-night": [
+        {
+          "id": "A1:Acme Browser:1.10.0",
+          "asset_id": "A1",
+          "hostname": "eg-wor-01",
+          "product": "Acme Browser",
+          "fixed_version": "1.10.0",
+          "hours": 3,
+          "risk": 196.0,
+          "advisory_ids": [
+            "ADV-001",
+            "ADV-001"
+          ],
+          "window_id": "sat-night"
+        },
+        {
+          "id": "A3:SecureAgent:3.0.0",
+          "asset_id": "A3",
+          "hostname": "eg-ser-03",
+          "product": "SecureAgent",
+          "fixed_version": "3.0.0",
+          "hours": 2,
+          "risk": 88.0,
+          "advisory_ids": [
+            "ADV-002"
+          ],
+          "window_id": "sat-night"
+        }
+      ],
+      "sun-night": [
+        {
+          "id": "A3:Acme Browser:1.10.0",
+          "asset_id": "A3",
+          "hostname": "eg-ser-03",
+          "product": "Acme Browser",
+          "fixed_version": "1.10.0",
+          "hours": 3,
+          "risk": 98.0,
+          "advisory_ids": [
+            "ADV-001"
+          ],
+          "window_id": "sun-night"
+        }
+      ]
+    },
+    "selected": [
+      {
+        "id": "A1:Acme Browser:1.10.0",
+        "asset_id": "A1",
+        "hostname": "eg-wor-01",
+        "product": "Acme Browser",
+        "fixed_version": "1.10.0",
+        "hours": 3,
+        "risk": 196.0,
+        "advisory_ids": [
+          "ADV-001",
+          "ADV-001"
+        ],
+        "window_id": "sat-night"
+      },
+      {
+        "id": "A3:SecureAgent:3.0.0",
+        "asset_id": "A3",
+        "hostname": "eg-ser-03",
+        "product": "SecureAgent",
+        "fixed_version": "3.0.0",
+        "hours": 2,
+        "risk": 88.0,
+        "advisory_ids": [
+          "ADV-002"
+        ],
+        "window_id": "sat-night"
+      },
+      {
+        "id": "A3:Acme Browser:1.10.0",
+        "asset_id": "A3",
+        "hostname": "eg-ser-03",
+        "product": "Acme Browser",
+        "fixed_version": "1.10.0",
+        "hours": 3,
+        "risk": 98.0,
+        "advisory_ids": [
+          "ADV-001"
+        ],
+        "window_id": "sun-night"
+      }
+    ],
+    "selected_ids": [
+      "A1:Acme Browser:1.10.0",
+      "A3:SecureAgent:3.0.0",
+      "A3:Acme Browser:1.10.0"
+    ],
+    "deferred": [
+      {
+        "id": "A4:PDF Studio:7.0",
+        "asset_id": "A4",
+        "hostname": "eg-ser-04",
+        "product": "PDF Studio",
+        "fixed_version": "7.0",
+        "hours": 2,
+        "risk": 39.2,
+        "advisory_ids": [
+          "ADV-006"
+        ]
+      },
+      {
+        "id": "A5:ChatDesk:4.5",
+        "asset_id": "A5",
+        "hostname": "eg-wor-05",
+        "product": "ChatDesk",
+        "fixed_version": "4.5",
+        "hours": 1,
+        "risk": 16.5,
+        "advisory_ids": [
+          "ADV-007"
+        ]
+      },
+      {
+        "id": "A5:LegacyDB Client:5.0.0",
+        "asset_id": "A5",
+        "hostname": "eg-wor-05",
+        "product": "LegacyDB Client",
+        "fixed_version": "5.0.0",
+        "hours": 4,
+        "risk": 31.5,
+        "advisory_ids": [
+          "ADV-003"
+        ]
+      },
+      {
+        "id": "A6:Backup Console:8.0",
+        "asset_id": "A6",
+        "hostname": "eg-lap-06",
+        "product": "Backup Console",
+        "fixed_version": "8.0",
+        "hours": 3,
+        "risk": 32.8,
+        "advisory_ids": [
+          "ADV-008"
+        ]
+      },
+      {
+        "id": "A7:Linux Sync:1.1",
+        "asset_id": "A7",
+        "hostname": "eg-ser-07",
+        "product": "Linux Sync",
+        "fixed_version": "1.1",
+        "hours": 1,
+        "risk": 24.0,
+        "advisory_ids": [
+          "ADV-009"
+        ]
+      },
+      {
+        "id": "A7:MultiTool:4.0.0",
+        "asset_id": "A7",
+        "hostname": "eg-ser-07",
+        "product": "MultiTool",
+        "fixed_version": "4.0.0",
+        "hours": 2,
+        "risk": 38.08,
+        "advisory_ids": [
+          "ADV-004"
+        ]
+      },
+      {
+        "id": "A8:MultiTool:4.0.0",
+        "asset_id": "A8",
+        "hostname": "eg-ser-08",
+        "product": "MultiTool",
+        "fixed_version": "4.0.0",
+        "hours": 2,
+        "risk": 47.6,
+        "advisory_ids": [
+          "ADV-004"
+        ]
+      },
+      {
+        "id": "A8:Remote Helper:2.5",
+        "asset_id": "A8",
+        "hostname": "eg-ser-08",
+        "product": "Remote Helper",
+        "fixed_version": "2.5",
+        "hours": 4,
+        "risk": 91.0,
+        "advisory_ids": [
+          "ADV-010"
+        ]
+      }
+    ],
+    "total_risk": 382.0,
+    "total_available_risk": 702.68,
+    "risk_covered_percent": 54.36,
+    "used_hours": {
+      "sat-night": 5.0,
+      "sun-night": 3.0
+    }
+  },
+  "schedule_improvement": 0.0,
+  "compliance": {
+    "score": 85.68,
+    "overall_score": 85.68,
+    "per_asset": [
+      {
+        "asset_id": "A1",
+        "hostname": "eg-wor-01",
+        "score": 85.45,
+        "passed": 13,
+        "failed": 2
+      },
+      {
+        "asset_id": "A2",
+        "hostname": "eg-wor-02",
+        "score": 81.82,
+        "passed": 12,
+        "failed": 3
+      },
+      {
+        "asset_id": "A3",
+        "hostname": "eg-ser-03",
+        "score": 90.91,
+        "passed": 13,
+        "failed": 2
+      },
+      {
+        "asset_id": "A4",
+        "hostname": "eg-ser-04",
+        "score": 83.64,
+        "passed": 13,
+        "failed": 2
+      },
+      {
+        "asset_id": "A5",
+        "hostname": "eg-wor-05",
+        "score": 87.27,
+        "passed": 13,
+        "failed": 2
+      },
+      {
+        "asset_id": "A6",
+        "hostname": "eg-lap-06",
+        "score": 87.27,
+        "passed": 13,
+        "failed": 2
+      },
+      {
+        "asset_id": "A7",
+        "hostname": "eg-ser-07",
+        "score": 83.64,
+        "passed": 13,
+        "failed": 2
+      },
+      {
+        "asset_id": "A8",
+        "hostname": "eg-ser-08",
+        "score": 85.45,
+        "passed": 13,
+        "failed": 2
+      }
+    ],
+    "earned_weight": 377.0,
+    "total_weight": 440.0,
+    "matrix": {
+      "controls": [
+        {
+          "id": "C11",
+          "title": "Unsupported software absent",
+          "weight": 4
+        },
+        {
+          "id": "C03",
+          "title": "Host firewall enabled",
+          "weight": 4
+        },
+        {
+          "id": "C13",
+          "title": "USB restrictions applied",
+          "weight": 2
+        },
+        {
+          "id": "C06",
+          "title": "Least privilege accounts",
+          "weight": 5
+        },
+        {
+          "id": "C04",
+          "title": "Disk encryption enabled",
+          "weight": 4
+        },
+        {
+          "id": "C01",
+          "title": "Automatic security updates",
+          "weight": 5
+        },
+        {
+          "id": "C08",
+          "title": "Secure boot enabled",
+          "weight": 3
+        },
+        {
+          "id": "C02",
+          "title": "Endpoint protection enabled",
+          "weight": 5
+        },
+        {
+          "id": "C07",
+          "title": "Application allowlisting",
+          "weight": 5
+        },
+        {
+          "id": "C10",
+          "title": "Backup agent healthy",
+          "weight": 3
+        },
+        {
+          "id": "C15",
+          "title": "Time synchronization healthy",
+          "weight": 2
+        },
+        {
+          "id": "C12",
+          "title": "Browser hardening applied",
+          "weight": 3
+        },
+        {
+          "id": "C05",
+          "title": "Screen lock policy",
+          "weight": 2
+        },
+        {
+          "id": "C14",
+          "title": "Local admin reviewed",
+          "weight": 4
+        },
+        {
+          "id": "C09",
+          "title": "Audit logging enabled",
+          "weight": 4
+        }
+      ],
+      "assets": [
+        {
+          "asset_id": "A1",
+          "hostname": "eg-wor-01",
+          "values": [
+            "fail",
+            "pass",
+            "pass",
+            "pass",
+            "fail",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ]
+        },
+        {
+          "asset_id": "A2",
+          "hostname": "eg-wor-02",
+          "values": [
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "fail",
+            "fail",
+            "pass",
+            "pass",
+            "pass",
+            "fail",
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ]
+        },
+        {
+          "asset_id": "A3",
+          "hostname": "eg-ser-03",
+          "values": [
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "fail",
+            "fail",
+            "pass",
+            "pass"
+          ]
+        },
+        {
+          "asset_id": "A4",
+          "hostname": "eg-ser-04",
+          "values": [
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "fail",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "fail"
+          ]
+        },
+        {
+          "asset_id": "A5",
+          "hostname": "eg-wor-05",
+          "values": [
+            "pass",
+            "pass",
+            "fail",
+            "fail",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ]
+        },
+        {
+          "asset_id": "A6",
+          "hostname": "eg-lap-06",
+          "values": [
+            "pass",
+            "fail",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "fail",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ]
+        },
+        {
+          "asset_id": "A7",
+          "hostname": "eg-ser-07",
+          "values": [
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "fail",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "fail",
+            "pass"
+          ]
+        },
+        {
+          "asset_id": "A8",
+          "hostname": "eg-ser-08",
+          "values": [
+            "fail",
+            "pass",
+            "pass",
+            "pass",
+            "fail",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ]
+        }
+      ]
+    }
+  },
+  "remediation": [
+    {
+      "id": "A1:C11",
+      "asset_id": "A1",
+      "owner_role": "Application Owner",
+      "action": "Remediate failed control: Unsupported software absent",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "compliance"
+    },
+    {
+      "id": "A2:C01",
+      "asset_id": "A2",
+      "owner_role": "Patch Manager",
+      "action": "Remediate failed control: Automatic security updates",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "compliance"
+    },
+    {
+      "id": "A4:C02",
+      "asset_id": "A4",
+      "owner_role": "Security Operations",
+      "action": "Remediate failed control: Endpoint protection enabled",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "compliance"
+    },
+    {
+      "id": "A4:C09",
+      "asset_id": "A4",
+      "owner_role": "Security Operations",
+      "action": "Remediate failed control: Audit logging enabled",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "compliance"
+    },
+    {
+      "id": "A5:C06",
+      "asset_id": "A5",
+      "owner_role": "Identity Team",
+      "action": "Remediate failed control: Least privilege accounts",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "compliance"
+    },
+    {
+      "id": "A6:C03",
+      "asset_id": "A6",
+      "owner_role": "Network Security",
+      "action": "Remediate failed control: Host firewall enabled",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "compliance"
+    },
+    {
+      "id": "A7:C07",
+      "asset_id": "A7",
+      "owner_role": "Security Operations",
+      "action": "Remediate failed control: Application allowlisting",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "compliance"
+    },
+    {
+      "id": "A7:C14",
+      "asset_id": "A7",
+      "owner_role": "Identity Team",
+      "action": "Remediate failed control: Local admin reviewed",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "compliance"
+    },
+    {
+      "id": "A8:C11",
+      "asset_id": "A8",
+      "owner_role": "Application Owner",
+      "action": "Remediate failed control: Unsupported software absent",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "compliance"
+    },
+    {
+      "id": "P01:ADV-001",
+      "asset_id": "A1",
+      "owner_role": "Patch Manager",
+      "action": "Upgrade Acme Browser to 1.10.0",
+      "due_in_days": 30,
+      "priority": "critical",
+      "source": "vulnerability"
+    },
+    {
+      "id": "P03:ADV-002",
+      "asset_id": "A3",
+      "owner_role": "Patch Manager",
+      "action": "Upgrade SecureAgent to 3.0.0",
+      "due_in_days": 30,
+      "priority": "critical",
+      "source": "vulnerability"
+    },
+    {
+      "id": "P10:ADV-005",
+      "asset_id": "A2",
+      "owner_role": "Patch Manager",
+      "action": "Apply compensating controls to OldViewer",
+      "due_in_days": 30,
+      "priority": "critical",
+      "source": "vulnerability"
+    },
+    {
+      "id": "P10:policy",
+      "asset_id": "A2",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application OldViewer",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "application_control"
+    },
+    {
+      "id": "P11:ADV-001",
+      "asset_id": "A3",
+      "owner_role": "Patch Manager",
+      "action": "Upgrade Acme Browser to 1.10.0",
+      "due_in_days": 30,
+      "priority": "critical",
+      "source": "vulnerability"
+    },
+    {
+      "id": "P12:policy",
+      "asset_id": "A4",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application PDF Studio",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "application_control"
+    },
+    {
+      "id": "P13:policy",
+      "asset_id": "A5",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application ChatDesk",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "application_control"
+    },
+    {
+      "id": "P14:ADV-008",
+      "asset_id": "A6",
+      "owner_role": "Patch Manager",
+      "action": "Upgrade Backup Console to 8.0",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "vulnerability"
+    },
+    {
+      "id": "P14:policy",
+      "asset_id": "A6",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application Backup Console",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "application_control"
+    },
+    {
+      "id": "P15:policy",
+      "asset_id": "A7",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application Linux Sync",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "application_control"
+    },
+    {
+      "id": "P16:ADV-010",
+      "asset_id": "A8",
+      "owner_role": "Patch Manager",
+      "action": "Upgrade Remote Helper to 2.5",
+      "due_in_days": 30,
+      "priority": "critical",
+      "source": "vulnerability"
+    },
+    {
+      "id": "P16:policy",
+      "asset_id": "A8",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application Remote Helper",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "application_control"
+    },
+    {
+      "id": "P17:ADV-001",
+      "asset_id": "A1",
+      "owner_role": "Patch Manager",
+      "action": "Upgrade Acme Browser to 1.10.0",
+      "due_in_days": 30,
+      "priority": "critical",
+      "source": "vulnerability"
+    },
+    {
+      "id": "P22:policy",
+      "asset_id": "A6",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application Archive Manager",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "application_control"
+    },
+    {
+      "id": "P23:policy",
+      "asset_id": "A7",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application Certificate Utility",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "application_control"
+    },
+    {
+      "id": "P34:policy",
+      "asset_id": "A2",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application Archive Manager",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "application_control"
+    },
+    {
+      "id": "P35:policy",
+      "asset_id": "A3",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application Certificate Utility",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "application_control"
+    },
+    {
+      "id": "P46:policy",
+      "asset_id": "A6",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application Archive Manager",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "application_control"
+    },
+    {
+      "id": "P47:policy",
+      "asset_id": "A7",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application Certificate Utility",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "application_control"
+    },
+    {
+      "id": "P58:policy",
+      "asset_id": "A2",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application Archive Manager",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "application_control"
+    },
+    {
+      "id": "P59:policy",
+      "asset_id": "A3",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application Certificate Utility",
+      "due_in_days": 30,
+      "priority": "high",
+      "source": "application_control"
+    },
+    {
+      "id": "A1:C04",
+      "asset_id": "A1",
+      "owner_role": "Endpoint Engineering",
+      "action": "Remediate failed control: Disk encryption enabled",
+      "due_in_days": 60,
+      "priority": "high",
+      "source": "compliance"
+    },
+    {
+      "id": "A2:C15",
+      "asset_id": "A2",
+      "owner_role": "Infrastructure",
+      "action": "Remediate failed control: Time synchronization healthy",
+      "due_in_days": 60,
+      "priority": "medium",
+      "source": "compliance"
+    },
+    {
+      "id": "A3:C05",
+      "asset_id": "A3",
+      "owner_role": "Endpoint Engineering",
+      "action": "Remediate failed control: Screen lock policy",
+      "due_in_days": 60,
+      "priority": "medium",
+      "source": "compliance"
+    },
+    {
+      "id": "A3:C12",
+      "asset_id": "A3",
+      "owner_role": "Endpoint Engineering",
+      "action": "Remediate failed control: Browser hardening applied",
+      "due_in_days": 60,
+      "priority": "medium",
+      "source": "compliance"
+    },
+    {
+      "id": "A6:C10",
+      "asset_id": "A6",
+      "owner_role": "Backup Operations",
+      "action": "Remediate failed control: Backup agent healthy",
+      "due_in_days": 60,
+      "priority": "medium",
+      "source": "compliance"
+    },
+    {
+      "id": "A8:C04",
+      "asset_id": "A8",
+      "owner_role": "Endpoint Engineering",
+      "action": "Remediate failed control: Disk encryption enabled",
+      "due_in_days": 60,
+      "priority": "high",
+      "source": "compliance"
+    },
+    {
+      "id": "P01:policy",
+      "asset_id": "A1",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application Acme Browser",
+      "due_in_days": 60,
+      "priority": "medium",
+      "source": "application_control"
+    },
+    {
+      "id": "P05:ADV-003",
+      "asset_id": "A5",
+      "owner_role": "Patch Manager",
+      "action": "Upgrade LegacyDB Client to 5.0.0",
+      "due_in_days": 60,
+      "priority": "high",
+      "source": "vulnerability"
+    },
+    {
+      "id": "P05:policy",
+      "asset_id": "A5",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application LegacyDB Client",
+      "due_in_days": 60,
+      "priority": "medium",
+      "source": "application_control"
+    },
+    {
+      "id": "P06:policy",
+      "asset_id": "A6",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application LegacyDB Client",
+      "due_in_days": 60,
+      "priority": "medium",
+      "source": "application_control"
+    },
+    {
+      "id": "P07:ADV-004",
+      "asset_id": "A7",
+      "owner_role": "Patch Manager",
+      "action": "Upgrade MultiTool to 4.0.0",
+      "due_in_days": 60,
+      "priority": "high",
+      "source": "vulnerability"
+    },
+    {
+      "id": "P08:ADV-004",
+      "asset_id": "A8",
+      "owner_role": "Patch Manager",
+      "action": "Upgrade MultiTool to 4.0.0",
+      "due_in_days": 60,
+      "priority": "high",
+      "source": "vulnerability"
+    },
+    {
+      "id": "P12:ADV-006",
+      "asset_id": "A4",
+      "owner_role": "Patch Manager",
+      "action": "Upgrade PDF Studio to 7.0",
+      "due_in_days": 60,
+      "priority": "high",
+      "source": "vulnerability"
+    },
+    {
+      "id": "P17:policy",
+      "asset_id": "A1",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application Acme Browser",
+      "due_in_days": 60,
+      "priority": "medium",
+      "source": "application_control"
+    },
+    {
+      "id": "P41:policy",
+      "asset_id": "A1",
+      "owner_role": "Application Control Owner",
+      "action": "Remove or approve denied application Database Workbench",
+      "due_in_days": 60,
+      "priority": "medium",
+      "source": "application_control"
+    },
+    {
+      "id": "A2:C08",
+      "asset_id": "A2",
+      "owner_role": "Endpoint Engineering",
+      "action": "Remediate failed control: Secure boot enabled",
+      "due_in_days": 90,
+      "priority": "medium",
+      "source": "compliance"
+    },
+    {
+      "id": "A5:C13",
+      "asset_id": "A5",
+      "owner_role": "Security Operations",
+      "action": "Remediate failed control: USB restrictions applied",
+      "due_in_days": 90,
+      "priority": "medium",
+      "source": "compliance"
+    },
+    {
+      "id": "P13:ADV-007",
+      "asset_id": "A5",
+      "owner_role": "Patch Manager",
+      "action": "Upgrade ChatDesk to 4.5",
+      "due_in_days": 90,
+      "priority": "medium",
+      "source": "vulnerability"
+    },
+    {
+      "id": "P15:ADV-009",
+      "asset_id": "A7",
+      "owner_role": "Patch Manager",
+      "action": "Upgrade Linux Sync to 1.1",
+      "due_in_days": 90,
+      "priority": "medium",
+      "source": "vulnerability"
+    }
+  ],
+  "compensating_controls": [
+    {
+      "program_id": "P10",
+      "asset_id": "A2",
+      "advisory_id": "ADV-005",
+      "source": "no_patch",
+      "controls": [
+        "restrict network access",
+        "enforce application allowlisting",
+        "increase endpoint monitoring"
+      ],
+      "reason": "no vendor patch available",
+      "estimated_reduction_percent": 40,
+      "original_risk": 72.0,
+      "residual_risk": 43.2
+    },
+    {
+      "candidate_id": "A4:PDF Studio:7.0",
+      "asset_id": "A4",
+      "source": "deferred_patch",
+      "reason": "patch deferred beyond current maintenance windows",
+      "controls": [
+        "restrict exposed services",
+        "increase endpoint monitoring",
+        "prioritize next maintenance window"
+      ],
+      "estimated_reduction_percent": 25,
+      "original_risk": 39.2,
+      "residual_risk": 29.4
+    },
+    {
+      "candidate_id": "A5:ChatDesk:4.5",
+      "asset_id": "A5",
+      "source": "deferred_patch",
+      "reason": "patch deferred beyond current maintenance windows",
+      "controls": [
+        "restrict exposed services",
+        "increase endpoint monitoring",
+        "prioritize next maintenance window"
+      ],
+      "estimated_reduction_percent": 25,
+      "original_risk": 16.5,
+      "residual_risk": 12.38
+    },
+    {
+      "candidate_id": "A5:LegacyDB Client:5.0.0",
+      "asset_id": "A5",
+      "source": "deferred_patch",
+      "reason": "patch deferred beyond current maintenance windows",
+      "controls": [
+        "restrict exposed services",
+        "increase endpoint monitoring",
+        "prioritize next maintenance window"
+      ],
+      "estimated_reduction_percent": 25,
+      "original_risk": 31.5,
+      "residual_risk": 23.62
+    },
+    {
+      "candidate_id": "A6:Backup Console:8.0",
+      "asset_id": "A6",
+      "source": "deferred_patch",
+      "reason": "patch deferred beyond current maintenance windows",
+      "controls": [
+        "restrict exposed services",
+        "increase endpoint monitoring",
+        "prioritize next maintenance window"
+      ],
+      "estimated_reduction_percent": 25,
+      "original_risk": 32.8,
+      "residual_risk": 24.6
+    },
+    {
+      "candidate_id": "A7:Linux Sync:1.1",
+      "asset_id": "A7",
+      "source": "deferred_patch",
+      "reason": "patch deferred beyond current maintenance windows",
+      "controls": [
+        "restrict exposed services",
+        "increase endpoint monitoring",
+        "prioritize next maintenance window"
+      ],
+      "estimated_reduction_percent": 25,
+      "original_risk": 24.0,
+      "residual_risk": 18.0
+    },
+    {
+      "candidate_id": "A7:MultiTool:4.0.0",
+      "asset_id": "A7",
+      "source": "deferred_patch",
+      "reason": "patch deferred beyond current maintenance windows",
+      "controls": [
+        "restrict exposed services",
+        "increase endpoint monitoring",
+        "prioritize next maintenance window"
+      ],
+      "estimated_reduction_percent": 25,
+      "original_risk": 38.08,
+      "residual_risk": 28.56
+    },
+    {
+      "candidate_id": "A8:MultiTool:4.0.0",
+      "asset_id": "A8",
+      "source": "deferred_patch",
+      "reason": "patch deferred beyond current maintenance windows",
+      "controls": [
+        "restrict exposed services",
+        "increase endpoint monitoring",
+        "prioritize next maintenance window"
+      ],
+      "estimated_reduction_percent": 25,
+      "original_risk": 47.6,
+      "residual_risk": 35.7
+    },
+    {
+      "candidate_id": "A8:Remote Helper:2.5",
+      "asset_id": "A8",
+      "source": "deferred_patch",
+      "reason": "patch deferred beyond current maintenance windows",
+      "controls": [
+        "restrict exposed services",
+        "increase endpoint monitoring",
+        "prioritize next maintenance window"
+      ],
+      "estimated_reduction_percent": 25,
+      "original_risk": 91.0,
+      "residual_risk": 68.25
+    }
+  ],
+  "trend": {
+    "available": true,
+    "metrics": {
+      "compliance_score": {
+        "previous": 78.0,
+        "current": 85.68,
+        "delta": 7.68
+      },
+      "vulnerability_count": {
+        "previous": 13.0,
+        "current": 13.0,
+        "delta": 0.0
+      },
+      "denied_count": {
+        "previous": 16.0,
+        "current": 19.0,
+        "delta": 3.0
+      },
+      "total_risk": {
+        "previous": 610.0,
+        "current": 774.68,
+        "delta": 164.68
+      }
+    },
+    "previous_score": 78.0,
+    "current_score": 85.68,
+    "delta": 7.68,
+    "direction": "improved"
+  }
+}
